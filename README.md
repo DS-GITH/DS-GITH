@@ -1,18 +1,24 @@
 <h1 align="center"> Desenvolvedor / Front-End 👨‍💻</h1>
 
 <p align="center">
-  <i>Estagiário na <b>ITIA</b> | Freelancer na <b>Arco Digital</b> | Apaixonado por tecnologia e inovação</i>
+  <i>Head Desenvolvimento <b>LTX-Academy</b> | Freelancer na <b>Arco Digital</b> | Apaixonado por tecnologia e inovação</i>
 </p>
 
 ---
 
 ## 🚀 Sobre mim  
 
-- 🎓 **Estagiário na ITIA (Instituto da Tecnologia e Inteligência Artificial)**  
+- 🎓 **Ex-Estagiário na ITIA (Instituto da Tecnologia e Inteligência Artificial)**  
   Atuo com desenvolvimento de soluções digitais e integração de sistemas.  
 
 - 💼 **Freelancer na Arco Digital**  
   Corrijo e otimizo códigos em livros digitais para escolas, garantindo qualidade e eficiência.  
+
+- 💼 **Head de Desenvolvimento LTX Academy**  
+  Atuo com desenvolvimento de soluções e produtos para o ecossistema. 
+
+- 💼 **TechLeader XpertDev**  
+  Atuo como desenvolvedor principal na software house X@pertDev
 
 - 💻 **Estilo raiz & híbrido**  
   Desenvolvedor que sabe programar **from scratch (com código puro)**, mas também aplica **low-code / no-code** com inteligência artificial e **prompts estratégicos**, experiência adquirida com o mentor **Sandro Mesquita**.  
